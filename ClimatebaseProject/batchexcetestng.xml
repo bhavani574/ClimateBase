@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+	<listeners>
+		<listener class-name="cb.listenerUtility.ListernerImpClass"></listener>
+	</listeners>
+	<test thread-count="5" name="Test">
+		<classes>
+			<class name="cb.findJobsTest.LoginButtonTest" />
+			<class name="cb.findJobsTest.SignupButtonTest" />
+			<class name="cb.findJobsTest.FindJobsLinksTest" />
+			<class name="cb.findJobsTest.SpeakFellwoshipTest" />
+			<class name="cb.findJobsTest.SignuplogoutTest" />
+			<class name="cb.jobSeekercreateTest.SignupasJobseekerTest" />
+			<class name="cb.findJobsTest.ViewCompanyTest" />
+			<class name="cb.findJobsTest.StoriesLinkTest" />
+			<class name="cb.findJobsTest.TalentDiscoverTest" />
+			<class name="cb.findJobsTest.FellowshipLinkTest" />
+			<class name="cb.jobSeekercreateTest.SaveJobTest" />
+			<class name="cb.findJobsTest.FindJobsTest" />
+		</classes>
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->
